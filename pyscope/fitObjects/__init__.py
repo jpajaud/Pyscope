@@ -1,0 +1,1 @@
+from pyscope.fitObjects.fitFunc import gaussFitObject, polarimetryFitObject
